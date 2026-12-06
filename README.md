@@ -6,7 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A hybrid **exact–heuristic solver** for the *Integrated Passenger and Parcel Transportation* problem of the SOICT 2026 Student Contest (round 2): a selective pickup-and-delivery routing problem with time windows, open routes, and heterogeneous taxis. The solver is a single Python 3.8 file that uses only the standard library.
-
+> **Team SyncWave** — Selected among **8 finalist teams** for the [SOICT 2026 Competition](https://soict.org/competition/) Final Presentation (3MT, Dec 4, 2026) · [Slides](file/8_SyncWave.pdf)
 > **Technical report:** [A Hybrid Exact–Heuristic Solver for the Integrated Passenger and Parcel Transportation Problem — arXiv:2611.22043](https://arxiv.org/abs/2611.22043)
 
 <details>
@@ -131,7 +131,7 @@ A taxi that stays idle is printed as `0`. The benefit on the first line is recom
 | [**Bùi Thế Dũng**](https://github.com/bui-the-dung) (*The Dung Bui*) | Conceptualization, hybrid exact–heuristic methodology design, and technical report. |
 | [**Nguyễn Hà Thu**](https://github.com/thuhahathu) (*Ha Thu Nguyen*) | Solver implementation and preprocessing refinement. |
 
-Both authors are undergraduate students at the University of Engineering and Technology, Vietnam National University, Hanoi (UET–VNU).
+Both authors competed as **Team SyncWave** and are undergraduate students at the University of Engineering and Technology, Vietnam National University, Hanoi (UET–VNU).
 
 ## AI assistance
 
